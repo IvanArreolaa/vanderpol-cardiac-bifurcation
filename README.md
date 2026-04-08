@@ -4,7 +4,7 @@ A computational study that extends the classical Van der Pol oscillator into occ
 
 **Authors:** Sri Sai Yarlagadda, Samantha Contreras, Ivan Arreola
 
-**Origin:** Numerical Analysis course project (UTSA, 2024), extended into occupational epidemiology application (2025)
+**Origin:** Numerical Analysis course project (UTSA, 2018), extended into occupational epidemiology application (2025)
 
 ## The Core Idea
 
